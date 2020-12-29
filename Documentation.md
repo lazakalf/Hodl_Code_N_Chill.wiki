@@ -1,9 +1,11 @@
 # How to Setup:
 
-**Step 1:** Install Python & Pip ()
+**Step 1:** Install Python
+[Download Python 3.7 ](https://www.python.org/dev/peps/pep-0537/)
+**Step 2:** Pip ()
 
-**Step 2:** Install Selenium (Web Scraping library)
-> this and that
-**Step 3: **
+**Step 3:** Install Selenium (Web Scraping library)
+
+**Step 4: **
 
 ***
