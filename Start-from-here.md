@@ -3,7 +3,7 @@
 ### Step 1: Download & Install Python
 
 To set it up, you watch [this tutorial](https://youtu.be/AdUZArA-kZw?t=19)
-or follow [this guide](https://phoenixnap.com/kb/how-to-install-python-3-windows) to install python and pip on windows 10.
+or follow [this guide](https://phoenixnap.com/kb/how-to-install-python-3-windows) to install python and pip (_python's package manager_) on windows 10.
 
 In case you have [issues recognizing python](https://youtu.be/AdUZArA-kZw?t=155). Then put the path of python in your environmental variables by:
 > Control Panel -> System & Security -> System -> Advance System Settings -> Advanced Tab / Environmental Variables -> Path / "C:\..." (_Your python's directory_)
