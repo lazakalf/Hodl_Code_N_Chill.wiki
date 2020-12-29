@@ -5,8 +5,13 @@
 To set it up, you watch [this tutorial](https://youtu.be/AdUZArA-kZw?t=19)
 or follow [this guide](https://phoenixnap.com/kb/how-to-install-python-3-windows) to install python and pip on windows 10.
 
+In case you have [issues recognizing python](https://youtu.be/AdUZArA-kZw?t=155). Then put the path of python in your environmental variables by:
+> Control Panel -> System & Security -> System -> Advance System Settings -> Advanced Tab / Environmental Variables -> Path / "C:\..." (_Your python's directory_)
+
 From here you can [Download Python 3.7.9](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe)
-Here is [Python 3.7.9 Official Documentation](https://docs.python.org/3.7/index.html)
+and 
+
+here you can find [Python 3.7.9 Official Documentation](https://docs.python.org/3.7/index.html)
 
 ### Step 2: Install & Setup an Editor (PyCharm)
 
